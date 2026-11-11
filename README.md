@@ -1,3 +1,5 @@
+<script data-goatcounter="https://oubninte.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+
 # Samir Oubninte, Ph.D.
 **Expert en Biostatistique & Science des Données | Ingénieur d’État**  
 📍 Québec, QC | 📞 581-978-3639 | ✉️ [samir.oubninte.1@ulaval.ca](mailto:samir.oubninte.1@ulaval.ca)  
