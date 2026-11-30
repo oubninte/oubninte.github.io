@@ -1,5 +1,6 @@
 [**English version — Full CV in English →**](../)
 <script data-goatcounter="https://oubninte.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<link rel="stylesheet" href="/assets/css/cv.css">
 
 # Samir Oubninte, Ph. D.
 **Biostatisticien — génétique statistique | Chercheur postdoctoral**
@@ -17,7 +18,7 @@ Mes travaux doctoraux ont abouti à **FounderRare**, un package statistique d’
 
 **Domaines de recherche :** biostatistique, génétique statistique, génomique, études d’association pangénomique (GWAS), segments IBD, recombinaison, science des données, recherche clinique, santé publique — **Research interests:** biostatistics, statistical genetics, genomics, genome-wide association studies (GWAS), IBD segments, recombination, data science, clinical research, public health
 
-**Sommaire :** [Formation](#formation) · [Expérience de recherche](#expérience-de-recherche) · [Publications](#publications) · [Expérience d’enseignement](#expérience-denseignement) · [Bourses et distinctions](#bourses-et-distinctions) · [Expertise technique](#expertise-technique) · [Expérience en industrie](#expérience-en-industrie) · [Certificats et formation complémentaire](#certificats-et-formation-complémentaire) · [Langues et intérêts](#langues-et-intérêts) · [Bénévolat et engagement](#bénévolat-et-engagement) · [Autres expériences](#autres-expériences)
+**Sommaire :** [Formation](#formation) · [Expérience de recherche](#expérience-de-recherche) · [Expérience d’enseignement](#expérience-denseignement) · [Expérience en industrie](#expérience-en-industrie) · [Stages](#stages) · [Autres expériences](#autres-expériences) · [Publications](#publications) · [Bourses et distinctions](#bourses-et-distinctions) · [Expertise technique](#expertise-technique) · [Certificats et formation complémentaire](#certificats-et-formation-complémentaire) · [Langues et intérêts](#langues-et-intérêts) · [Bénévolat et engagement](#bénévolat-et-engagement)
 
 <a id="formation"></a>
 ## Formation
@@ -41,16 +42,13 @@ Solide base en mathématiques pures et analyse quantitative.
 
 *Évaluation comparative du MIFI (Ministère de l’Immigration, de la Francisation et de l’Intégration, Québec) pour des études effectuées hors du Québec : diplôme d’études secondaires (DES, Québec) et une année d’études collégiales préuniversitaires réussie.*
 
-### Premiers stages de recherche
-* **Projet de fin d’études** | *RMA Assurance, Casablanca, Maroc (février – juin 2014)* — épuration et validation de bases de données ; segmentation marketing ; automatisation de l’étude tarifaire RC automobile (VBA, SAS)
-* **Stage de perfectionnement** | *Université Cadi Ayyad, Maroc (2013)* — application des réseaux de neurones à l’évaluation du risque de crédit bancaire
 
 <a id="expérience-de-recherche"></a>
 ## Expérience de recherche
 
 ### Chercheur doctoral
 *Université Laval, Québec — septembre 2019 – janvier 2026*
-* Recherche doctorale : inférence des recombinaisons, détection de segments identiques par descendance (IBD) et généalogies de population fondatrice
+* Travaux de thèse : méthodes statistiques pour traiter les recombinaisons dans les familles et établir le lien variants rares – maladie complexe
 * Développement de FounderRare, package statistique d’identification de variants rares dans les maladies complexes
 * Mise en œuvre des méthodes principalement en R, avec Python, SAS, PLINK et msprime/tskit, en environnement de calcul de haute performance (HPC)
 
@@ -68,28 +66,10 @@ Solide base en mathématiques pures et analyse quantitative.
 * Analyse et interprétation de données épidémiologiques avec une approche fondée sur les techniques de modélisation statistique
 * Collaboration interdisciplinaire avec chercheurs, cliniciens et spécialistes en santé pour l’optimisation des méthodes d’analyse
 
-<a id="publications"></a>
-## Publications
-
-### Prépublications
-* Oubninte, S., Ruczinski, I., Yanek, L. R., Mathias, R. et Bureau, A. (2026). The reliability and accuracy of recombination inferred by Shapeit2 duoHMM on whole genome sequence. **bioRxiv**. DOI : [10.64898/2026.05.06.723015](https://doi.org/10.64898/2026.05.06.723015).
-
-* Oubninte, S., Girard, S., Moreau, C. et Bureau, A. (2025). FounderRare: A Novel Statistical Package to Identify Rare Variants in Complex Diseases. **medRxiv**. DOI : [10.1101/2025.09.11.25335516](https://doi.org/10.1101/2025.09.11.25335516).
-
-* Oubninte, S., Girard, S., Moreau, C., Maziade, M. et Bureau, A. (2025). Statistical approach leveraging genealogies of populations with a founder effect and identical by descent segments to identify rare variants in complex diseases. **medRxiv**. DOI : [10.1101/2025.09.16.25335588](https://doi.org/10.1101/2025.09.16.25335588).
-
-### Logiciels de recherche
-* **FounderRare** — package statistique d’identification de variants rares dans les maladies complexes, fondé sur les généalogies de populations fondatrices et les segments IBD, développé pendant le doctorat (prépublication ci-dessus) ; profil GitHub de l’auteur : [github.com/oubninte](https://github.com/oubninte).
-
-### Résumés et affiches de conférence
-* Oubninte, S., Ruczinski, I., Yanek, L. R., Mathias, R. et Bureau, A. (2021). The Reliability and Accuracy of Recombination Inferred by Shapeit2 duoHMM on Whole Genome Sequence. Dans *Genetic Epidemiology*, vol. 45, n° 7, p. 778–779. Wiley. Résumé de conférence.
-
-* Oubninte, S. (2023). *Statistical approach leveraging Founder Population Genealogy and Identical by Descent Segments (IBDS) to Identify Rare Variants in Complex Diseases*. Résumé accepté sous forme d’affiche à l’International Genetic Epidemiology Society (IGES) 2023.
-
 <a id="expérience-denseignement"></a>
 ## Expérience d’enseignement
 
-### Chargé de sessions cliniques — Concepts avancés en modélisation statistique I (EPM-8006)
+### Chargé de sessions cliniques — [Concepts avancés en modélisation statistique I](https://www.ulaval.ca/etudes/cours/epm-8006-concepts-avances-en-modelisation-statistique-i) (EPM-8006)
 *Université Laval, Québec — session d’automne 2025*
 * Enseignement de la modélisation statistique avancée pour les cycles supérieurs. Outils utilisés : R principalement et SAS
 * Vulgarisation de concepts complexes (modèles de régression, inférence) auprès de publics variés
@@ -99,29 +79,6 @@ Solide base en mathématiques pures et analyse quantitative.
 *Université Laval, Québec — session d’automne 2024*
 * Animation des séances de travaux pratiques, dispensées en anglais, et accompagnement des étudiants dans l’application concrète des concepts abordés dans le cours (cours donné entièrement en anglais par le professeur)
 * Correction et suivi pédagogique des examens et des travaux pratiques
-
-<a id="bourses-et-distinctions"></a>
-## Bourses et distinctions
-* Bénéficiaire de la bourse d’exemption des droits de scolarité supplémentaires
-* Bénéficiaire de la bourse de recherche de l’Université Laval
-* Bénéficiaire de la bourse de persévérance accordée par ACCEM
-
-<a id="expertise-technique"></a>
-## Expertise technique
-
-### Statistiques et modélisation
-* **Modélisation avancée :** équations d’estimation généralisées (GEE), modèles linéaires mixtes généralisés (GLMM), analyse de survie, modèles mixtes, inférence bayésienne
-* **Génétique statistique :** détection de segments IBD, analyse de recombinaison
-* **Apprentissage automatique (machine learning) :** animation des travaux pratiques du cours Machine Learning for Signal Processing (automne 2024) ; formation en réseaux de neurones et apprentissage profond (certificats)
-* **Épidémiologie génétique :** analyse de données de recherche clinique et de santé publique (CISSS de Chaudière-Appalaches)
-* **Méthodologie :** conception de plans d’expérience, échantillonnage, validation de modèles prédictifs
-
-### Programmation et écosystème de données
-* **Langages :** R, SAS, Python, SQL
-* **SAS :** analyses statistiques au CISSS de Chaudière-Appalaches (2021 – 2022) et enseignement dans EPM-8006 (automne 2025)
-* **Outils génomiques :** PLINK, msprime/tskit, Shell
-* **Outils :** Git/GitHub, LaTeX, Power BI
-* **Environnement :** Linux/Unix, calcul de haute performance (HPC)
 
 <a id="expérience-en-industrie"></a>
 ## Expérience en industrie
@@ -146,6 +103,84 @@ Solide base en mathématiques pures et analyse quantitative.
 * Optimisation des méthodologies de contrôle et élaboration de recommandations pour l’intégration de la POD dans les protocoles industriels
 * Analyse et modélisation des données expérimentales avec MATLAB, Excel et VBA
 * Rédaction de rapports techniques et présentation des résultats aux équipes de recherche et partenaires industriels
+
+<a id="stages"></a>
+## Stages
+
+### Projet de fin d’études
+*RMA Assurance, Casablanca, Maroc — février – juin 2014*
+* Épuration et validation de bases de données
+* Segmentation marketing
+* Automatisation de l’étude tarifaire RC automobile (VBA, SAS)
+
+### Stage de perfectionnement
+*Faculté des Sciences et Techniques (FSTG), Université Cadi Ayyad, Marrakech, Maroc — 2013*
+* Application des réseaux de neurones à l’évaluation du risque de crédit bancaire
+
+### Stage
+*Best Milk (industrie laitière), Maroc*
+* Stage en environnement de production laitière, avec utilisation de SAP
+
+<a id="autres-expériences"></a>
+## Autres expériences
+
+### Représentant porte-à-porte
+*Vertdure — 2025 – présent*
+
+### Valet, patrouilleur
+*Indigo — 2022 – présent (actuellement en congé sans solde)*
+* Service à la clientèle aux plus hauts standards
+
+### Agent de sécurité temporaire – COVID-19
+*Garda — 2020 – 2022*
+* Application des consignes sanitaires et service à la clientèle optimal
+
+### Projets scolaires en statistiques / analyse de données
+* Modélisation du trafic aérien (Toulouse-Blagnac) avec R
+* Évaluation d’options et modélisation des taux d’intérêt avec Excel et VBA
+* Simulation de Monte-Carlo pour les cours d’actions avec Python
+* Gestion hôtelière sous NetBeans (Java)
+
+<a id="publications"></a>
+## Publications
+
+### Prépublications
+* Oubninte, S., Ruczinski, I., Yanek, L. R., Mathias, R. et Bureau, A. (2026). The reliability and accuracy of recombination inferred by Shapeit2 duoHMM on whole genome sequence. **bioRxiv**. DOI : [10.64898/2026.05.06.723015](https://doi.org/10.64898/2026.05.06.723015).
+
+* Oubninte, S., Girard, S., Moreau, C. et Bureau, A. (2025). FounderRare: A Novel Statistical Package to Identify Rare Variants in Complex Diseases. **medRxiv**. DOI : [10.1101/2025.09.11.25335516](https://doi.org/10.1101/2025.09.11.25335516).
+
+* Oubninte, S., Girard, S., Moreau, C., Maziade, M. et Bureau, A. (2025). Statistical approach leveraging genealogies of populations with a founder effect and identical by descent segments to identify rare variants in complex diseases. **medRxiv**. DOI : [10.1101/2025.09.16.25335588](https://doi.org/10.1101/2025.09.16.25335588).
+
+### Logiciels de recherche
+* **FounderRare** — package statistique d’identification de variants rares dans les maladies complexes, fondé sur les généalogies de populations fondatrices et les segments IBD, développé pendant le doctorat (prépublication ci-dessus) ; profil GitHub de l’auteur : [github.com/oubninte](https://github.com/oubninte).
+
+### Résumés et affiches de conférence
+* Oubninte, S., Ruczinski, I., Yanek, L. R., Mathias, R. et Bureau, A. (2021). The Reliability and Accuracy of Recombination Inferred by Shapeit2 duoHMM on Whole Genome Sequence. Dans *Genetic Epidemiology*, vol. 45, n° 7, p. 778–779. Wiley. Résumé de conférence.
+
+* Oubninte, S. (2023). *Statistical approach leveraging Founder Population Genealogy and Identical by Descent Segments (IBDS) to Identify Rare Variants in Complex Diseases*. Résumé accepté sous forme d’affiche à l’International Genetic Epidemiology Society (IGES) 2023.
+
+<a id="bourses-et-distinctions"></a>
+## Bourses et distinctions
+* Bénéficiaire de la bourse d’exemption des droits de scolarité supplémentaires
+* Bénéficiaire de la bourse de recherche de l’Université Laval
+* Bénéficiaire de la bourse de persévérance accordée par ACCEM
+
+<a id="expertise-technique"></a>
+## Expertise technique
+
+### Statistiques et modélisation
+* **Modélisation avancée :** équations d’estimation généralisées (GEE), modèles linéaires mixtes généralisés (GLMM), analyse de survie, modèles mixtes, inférence bayésienne
+* **Génétique statistique :** détection de segments IBD, analyse de recombinaison, GWAS
+* **Apprentissage automatique (machine learning) :** animation des travaux pratiques du cours Machine Learning for Signal Processing (automne 2024) ; formation en réseaux de neurones et apprentissage profond (certificats)
+* **Épidémiologie génétique :** analyse de données de recherche clinique et de santé publique (CISSS de Chaudière-Appalaches)
+* **Méthodologie :** conception de plans d’expérience, échantillonnage, validation de modèles prédictifs
+
+### Programmation et écosystème de données
+* **Langages :** R, SAS, Python, SQL
+* **SAS :** analyses statistiques au CISSS de Chaudière-Appalaches (2021 – 2022) et enseignement dans EPM-8006 (automne 2025)
+* **Outils génomiques :** PLINK, msprime/tskit, Shell
+* **Outils :** Git/GitHub, LaTeX, Power BI
+* **Environnement :** Linux/Unix, calcul de haute performance (HPC)
 
 <a id="certificats-et-formation-complémentaire"></a>
 ## Certificats et formation complémentaire
@@ -174,11 +209,6 @@ Solide base en mathématiques pures et analyse quantitative.
 
 ### Affiliations
 * Membre du club IAF (ingénieurs actuaires et financiers)
-
-<a id="autres-expériences"></a>
-## Autres expériences
-* Emplois étudiants en service à la clientèle, Québec (2020 – 2025)
-
 ---
 
 [**English version — Full CV in English →**](../)
