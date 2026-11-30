@@ -118,14 +118,14 @@ Solide base en mathématiques pures et analyse quantitative.
 * Application des réseaux de neurones à l’évaluation du risque de crédit bancaire
 
 ### Stage
-*Best Milk (industrie laitière), Maroc*
+*Best Milk (industrie laitière), Maroc — été 2012*
 * Stage en environnement de production laitière, avec utilisation de SAP
 
 <a id="autres-expériences"></a>
 ## Autres expériences
 
 ### Représentant porte-à-porte
-*Vertdure — 2025 – présent*
+*OSL — 2026*
 
 ### Valet, patrouilleur
 *Indigo — 2022 – présent (actuellement en congé sans solde)*
@@ -176,7 +176,7 @@ Solide base en mathématiques pures et analyse quantitative.
 * **Méthodologie :** conception de plans d’expérience, échantillonnage, validation de modèles prédictifs
 
 ### Programmation et écosystème de données
-* **Langages :** R, SAS, Python, SQL
+* **Langages :** R (expert), SAS, Python, SQL
 * **SAS :** analyses statistiques au CISSS de Chaudière-Appalaches (2021 – 2022) et enseignement dans EPM-8006 (automne 2025)
 * **Outils génomiques :** PLINK, msprime/tskit, Shell
 * **Outils :** Git/GitHub, LaTeX, Power BI
