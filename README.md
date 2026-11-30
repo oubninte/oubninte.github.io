@@ -118,14 +118,14 @@ Solid foundation in pure mathematics and quantitative analysis.
 * Applied neural networks to bank credit scoring
 
 ### Internship
-*Best Milk (dairy industry), Morocco*
-* Early-career internship in a dairy production environment, working with SAP
+*Best Milk (dairy industry), Morocco — Summer 2012*
+* Internship in a dairy production environment, working with SAP
 
 <a id="other-experience"></a>
 ## Other Experience
 
 ### Door-to-Door Representative
-*Vertdure — 2025–present*
+*OSL — 2026*
 
 ### Valet, Patroller
 *Indigo — 2022–present (currently on unpaid leave)*
@@ -176,7 +176,7 @@ Solid foundation in pure mathematics and quantitative analysis.
 * **Methodology:** experimental design, sampling, validation of predictive models
 
 ### Programming and Data Ecosystem
-* **Languages:** R, SAS, Python, SQL
+* **Languages:** R (expert), SAS, Python, SQL
 * **SAS:** statistical analyses at CISSS de Chaudière-Appalaches (2021–2022) and teaching in EPM-8006 (Fall 2025)
 * **Genomic tools:** PLINK, msprime/tskit, Shell
 * **Tools:** Git/GitHub, LaTeX, Power BI
